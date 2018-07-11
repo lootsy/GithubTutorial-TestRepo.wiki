@@ -2,11 +2,6 @@
 
 Hallo & HERZlich WillKOMMEN im [GithubTutorial-TestRepo](..) Wiki!
 
-## Abkürzungen
-
-- YT: YouTube
-- GH: Git
-
 ## Pull Requests von "Fork" nach "Upstream"
 
 > [...]
@@ -36,3 +31,9 @@ Hallo & HERZlich WillKOMMEN im [GithubTutorial-TestRepo](..) Wiki!
 
 ### "upstream" als weiteren Remote einrichten
 - [Gist "Keeping a fork up to date"](https://gist.github.com/lootsy/69209639cd99b6dabf20d283f103321e/)
+
+## Abkürzungen
+
+- YT: YouTube
+- SO: stackoverflow
+- Q&A: questions and anserws, Fragen und Antworten
