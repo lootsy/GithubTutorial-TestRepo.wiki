@@ -2,18 +2,24 @@
 
 Hallo & HERZlich WillKOMMEN im GithubTutorial-TestRepo Wiki!
 
-## Links
+## Abkürzungen
 
-Hier haue ich ein paar Links rein, die ich für sinnvoll erachte.
+- YT: YouTube
+- GH: Git
 
-- Youtube-Playlist [Git & GitHub](https://www.youtube.com/watch?v=DR7MLaAKcUk&list=PLfdtiltiRHWFEbt9V04NrbmksLV4Pdf3j) von [Codecourse](https://www.codecourse.com/lessons)
+## Pull Requests von "Fork" nach "Upstream"
+
+- YT-Playlist [Git & GitHub](https://www.youtube.com/watch?v=DR7MLaAKcUk&list=PLfdtiltiRHWFEbt9V04NrbmksLV4Pdf3j) von [Codecourse](https://www.codecourse.com/lessons); englisch
   - Folge 10 von 11: [Pull requests](https://www.youtube.com/watch?v=FQsBmnZvBdc)
-- YT: [Your First GitHub Pull Request (in 10 Mins)](https://www.youtube.com/watch?v=dSl_qnWO104)
+- YT: [Your First GitHub Pull Request (in 10 Mins)](https://www.youtube.com/watch?v=dSl_qnWO104); englisch
 
 ## Git
 
 ### Eine längere Einführung
 
 - Versionskontrolle mit Git
-  - YT: [Teil 1, Einführung](https://www.youtube.com/watch?v=s3-nKliIzZA)
-  - YT: [Teil 2, Praxis-Tutorial](https://www.youtube.com/watch?v=1BHFCk2aZKo)
+  - YT: [Teil 1, Einführung](https://www.youtube.com/watch?v=s3-nKliIzZA); deutsch
+  - YT: [Teil 2, Praxis-Tutorial](https://www.youtube.com/watch?v=1BHFCk2aZKo); deutsch
+
+### "upstream" als weiteren Remote einrichten
+- Gist 
