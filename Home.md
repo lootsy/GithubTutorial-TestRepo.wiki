@@ -22,4 +22,4 @@ Hallo & HERZlich WillKOMMEN im GithubTutorial-TestRepo Wiki!
   - YT: [Teil 2, Praxis-Tutorial](https://www.youtube.com/watch?v=1BHFCk2aZKo); deutsch
 
 ### "upstream" als weiteren Remote einrichten
-- Gist 
+- [Gist "Keeping a fork up to date"](https://gist.github.com/lootsy/69209639cd99b6dabf20d283f103321e/)
